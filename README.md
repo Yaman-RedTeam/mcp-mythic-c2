@@ -40,6 +40,8 @@ Two **Model Context Protocol (MCP)** servers that let an LLM (e.g. Claude Deskto
 
 ## 🚀 Setup
 
+> 📘 New here? See the full walkthrough in [GUIDE.md](./GUIDE.md).
+
 ### ControlledFS-MCP
 
 ```bash

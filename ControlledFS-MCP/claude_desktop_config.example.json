@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "oco-ai-mcp": {
+      "command": "python",
+      "args": [
+        "/full/path/to/ControlledFS-MCP/server.py"
+      ]
+    }
+  }
+}
